@@ -1,0 +1,1 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_button_event" id="*|v:Hi(tszDdNa2;p]hQ" x="0" y="0"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="basic_show_icon" id="45M@R*1~`(7rqO%_6]c2"><field name="i">IconNames.Heart</field></block></statement></block></xml>
